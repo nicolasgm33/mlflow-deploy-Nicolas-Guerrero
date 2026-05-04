@@ -1,4 +1,4 @@
-artifact_path: file:///workspaces/mlflow-deploy-Nicolas-Guerrero/mlruns/models/m-6d6e1219419544c698ff2a63b13f623d/artifacts
+artifact_path: file:///workspaces/mlflow-deploy-Nicolas-Guerrero/mlruns/219610803638151094/models/m-837c375f135b40fb91041d68c4b15863/artifacts
 flavors:
   python_function:
     env:
@@ -16,11 +16,11 @@ flavors:
     skops_trusted_types: null
 is_signature_from_type_hint: false
 mlflow_version: 3.11.1
-model_id: m-6d6e1219419544c698ff2a63b13f623d
+model_id: m-837c375f135b40fb91041d68c4b15863
 model_size_bytes: 2647
-model_uuid: m-6d6e1219419544c698ff2a63b13f623d
+model_uuid: m-837c375f135b40fb91041d68c4b15863
 prompts: null
-run_id: c31f1dd05821409e8f8e206b40cfc073
+run_id: 0b1834887e314a61b65eaf68991f65ba
 saved_input_example_info:
   artifact_path: input_example.json
   pandas_orient: split
@@ -36,4 +36,4 @@ signature:
   outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
   params: null
 type_hint_from_example: false
-utc_time_created: '2026-05-04 21:37:37.690516'
+utc_time_created: '2026-05-04 22:54:35.845246'

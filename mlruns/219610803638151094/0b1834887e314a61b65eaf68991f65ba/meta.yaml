@@ -1,0 +1,14 @@
+artifact_uri: file:///workspaces/mlflow-deploy-Nicolas-Guerrero/mlruns/219610803638151094/0b1834887e314a61b65eaf68991f65ba/artifacts
+end_time: 1777935279993
+entry_point_name: ''
+experiment_id: '219610803638151094'
+lifecycle_stage: active
+run_id: 0b1834887e314a61b65eaf68991f65ba
+run_name: nebulous-zebra-398
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777935275248
+status: 3
+tags: []
+user_id: codespace
