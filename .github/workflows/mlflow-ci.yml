@@ -26,6 +26,11 @@ jobs:
       - name: Install dependencies
         run: make install
 
+      - name: Clean previous MLflow folders
+        run: |
+          rm -rf mlruns Results
+          mkdir -p mlruns Results
+
       - name: Format code
         run: make format
 

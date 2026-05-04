@@ -24,7 +24,8 @@ def main():
     tracking_uri = "file://" + os.path.abspath("mlruns")
     mlflow.set_tracking_uri(tracking_uri)
 
-    experiment_name = "CI-CD-MLflow-Pipeline"
+    github_run_id = os.environ.get("GITHUB_RUN_ID", "local")
+    experiment_name = "CI-CD-MLflow-Pipeline-" + github_run_id
     mlflow.set_experiment(experiment_name)
 
     print(f"--- Tracking URI: {tracking_uri} ---")

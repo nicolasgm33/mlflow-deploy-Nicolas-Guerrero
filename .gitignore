@@ -216,3 +216,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+mlruns/*
+!mlruns/.gitkeep
+
+Results/*
+!Results/.gitkeep
+
+__pycache__/
+*.pyc
