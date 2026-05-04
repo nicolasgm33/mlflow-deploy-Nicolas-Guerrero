@@ -1,5 +1,18 @@
-# filepath: /home/manuelcastiblan/academic/mlflow-deploy/mlflow-deploy/Makefile
+.RECIPEPREFIX := >
+
+install:
+>python -m pip install --upgrade pip
+>pip install -r requirements.txt
+
+format:
+>black train.py validate.py
+
 train:
-	python src/train.py  
+>python train.py
+
 validate:
-	python src/validate.py 
+>python validate.py
+
+eval: validate
+
+all: install format train validate

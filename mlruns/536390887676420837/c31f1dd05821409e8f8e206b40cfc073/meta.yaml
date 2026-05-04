@@ -1,0 +1,14 @@
+artifact_uri: file:///workspaces/mlflow-deploy-Nicolas-Guerrero/mlruns/c31f1dd05821409e8f8e206b40cfc073/artifacts
+end_time: 1777930662260
+entry_point_name: ''
+experiment_id: '536390887676420837'
+lifecycle_stage: active
+run_id: c31f1dd05821409e8f8e206b40cfc073
+run_name: wise-sponge-411
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777930657132
+status: 3
+tags: []
+user_id: codespace

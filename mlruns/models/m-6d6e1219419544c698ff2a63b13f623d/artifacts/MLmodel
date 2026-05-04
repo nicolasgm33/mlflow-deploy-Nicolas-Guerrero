@@ -1,0 +1,39 @@
+artifact_path: file:///workspaces/mlflow-deploy-Nicolas-Guerrero/mlruns/models/m-6d6e1219419544c698ff2a63b13f623d/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.1
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.11.1
+model_id: m-6d6e1219419544c698ff2a63b13f623d
+model_size_bytes: 2647
+model_uuid: m-6d6e1219419544c698ff2a63b13f623d
+prompts: null
+run_id: c31f1dd05821409e8f8e206b40cfc073
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "pregnancies", "required": true}, {"type": "long",
+    "name": "glucose", "required": true}, {"type": "long", "name": "blood_pressure",
+    "required": true}, {"type": "long", "name": "skin_thickness", "required": true},
+    {"type": "long", "name": "insulin", "required": true}, {"type": "double", "name":
+    "bmi", "required": true}, {"type": "double", "name": "diabetes_pedigree", "required":
+    true}, {"type": "long", "name": "age", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-05-04 21:37:37.690516'

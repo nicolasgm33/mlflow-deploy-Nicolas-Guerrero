@@ -1,0 +1,8 @@
+artifact_location: file:///workspaces/mlflow-deploy-Nicolas-Guerrero/mlruns
+creation_time: 1777930655370
+experiment_id: '536390887676420837'
+last_update_time: 1777930655370
+lifecycle_stage: active
+name: CI-CD-MLflow-Pipeline
+trace_location: null
+workspace: default
